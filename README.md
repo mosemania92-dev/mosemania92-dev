@@ -1,4 +1,4 @@
- />## Hi !# Hi, I'm Moses Ng'ang'a 👋
+ /> # Hi, I'm Moses Ng'ang'a 👋
 
 Software Engineering student at **PLP Academy**, training as a full-stack developer and AI-certified through PLP. I build, break, and fix things, and I'm focused on building products where AI is part of the core.
 
